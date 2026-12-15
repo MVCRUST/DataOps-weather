@@ -13,35 +13,35 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 9.8,
-    "feels_like": 9.14,
-    "temp_min": 9.62,
-    "temp_max": 10.91,
-    "pressure": 1019,
-    "humidity": 90,
-    "sea_level": 1019,
-    "grnd_level": 1006
+    "temp": 12.79,
+    "feels_like": 12.58,
+    "temp_min": 12.51,
+    "temp_max": 13.68,
+    "pressure": 1020,
+    "humidity": 94,
+    "sea_level": 1020,
+    "grnd_level": 1007
   },
   "visibility": 10000,
   "wind": {
     "speed": 1.79,
-    "deg": 237,
-    "gust": 2.24
+    "deg": 212,
+    "gust": 4.02
   },
   "clouds": {
-    "all": 91
+    "all": 100
   },
-  "dt": 1797228441,
+  "dt": 1797309475,
   "sys": {
     "type": 2,
-    "id": 2134183,
+    "id": 2135909,
     "country": "GB",
-    "sunrise": 1797235627,
-    "sunset": 1797264064
+    "sunrise": 1797322078,
+    "sunset": 1797350469
   },
   "timezone": 0,
   "id": 2656173,
   "name": "Bath",
   "cod": 200,
-  "_last_updated_utc": "2026-12-14T06:08:27.126Z"
+  "_last_updated_utc": "2026-12-15T04:37:55.844Z"
 }
