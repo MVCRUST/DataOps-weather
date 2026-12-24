@@ -13,25 +13,25 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 12.33,
-    "feels_like": 12.07,
+    "temp": 12.22,
+    "feels_like": 11.95,
     "temp_min": 11.94,
-    "temp_max": 13.41,
-    "pressure": 1021,
+    "temp_max": 12.85,
+    "pressure": 1022,
     "humidity": 94,
-    "sea_level": 1021,
-    "grnd_level": 1008
+    "sea_level": 1022,
+    "grnd_level": 1009
   },
   "visibility": 10000,
   "wind": {
     "speed": 4.02,
-    "deg": 251,
-    "gust": 5.36
+    "deg": 294,
+    "gust": 5.81
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1798141620,
+  "dt": 1798156660,
   "sys": {
     "type": 2,
     "id": 2136486,
@@ -43,5 +43,5 @@
   "id": 2656173,
   "name": "Bath",
   "cod": 200,
-  "_last_updated_utc": "2026-12-24T19:50:02.453Z"
+  "_last_updated_utc": "2026-12-24T23:57:40.979Z"
 }
